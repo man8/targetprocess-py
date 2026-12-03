@@ -5,6 +5,7 @@
 # settings we rely on must be restated in this file.
 
 language: en-ZA
+tone_instructions: "Follow-ups are tracked in Linear and filed by us. Never offer, suggest or ask about creating GitHub or GitLab issues, and never create one unless told to."
 
 reviews:
   profile: assertive
